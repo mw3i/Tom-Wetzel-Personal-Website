@@ -116,7 +116,7 @@ export default function Home() {
               News, podcasts &amp; interviews
             </p>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Watch and listen to Tom&apos;s recent appearances.
+              Recent news coverage, podcast episodes, and interviews.
             </p>
           </Link>
           <Link
@@ -130,7 +130,7 @@ export default function Home() {
               Writing &amp; commentary
             </p>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              A collection of articles written by and about Tom.
+              A collection of published articles and commentary.
             </p>
           </Link>
         </div>

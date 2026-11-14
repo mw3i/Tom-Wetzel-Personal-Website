@@ -9,7 +9,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata: Metadata = createPageMetadata({
   title: "Media",
   description:
-    "News appearances, podcast episodes, and interviews featuring Tom Wetzel.",
+    "News coverage, podcast episodes, and interviews.",
   path: "/media",
 });
 
