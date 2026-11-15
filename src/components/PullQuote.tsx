@@ -51,13 +51,13 @@ export function PullQuote({ book }: { book: Book }) {
 
   return (
     <div
-      className="border-b border-line bg-navy"
+      className="border-b border-line bg-white"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <div className="mx-auto max-w-3xl px-6 py-14 text-center sm:py-20">
+      <div className="mx-auto max-w-3xl px-6 py-10 text-center sm:py-12">
         <div className="grid" aria-live={paused ? "polite" : "off"}>
           {quotes.map((quote, index) => {
             const works = quote.authorWorks ?? [];

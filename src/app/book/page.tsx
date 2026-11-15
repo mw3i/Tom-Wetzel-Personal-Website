@@ -49,19 +49,19 @@ export default function BookPage() {
       </PhotoBand>
 
       {book.longDescription && (
-        <Section>
+        <Section compact>
           <div className="grid gap-10 sm:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] sm:items-center sm:gap-16">
             <p className="text-lg leading-relaxed text-ink-soft">
               {book.longDescription}
             </p>
             {diagram && (
               <div>
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
+                <div className="relative aspect-video w-full overflow-hidden rounded-sm">
                   <Image
                     src={diagram}
                     alt="Motivation vs. discipline diagram"
                     fill
-                    className="object-contain p-4"
+                    className="object-contain"
                   />
                 </div>
                 <p className="mt-2 text-right text-xs text-steel">&copy;</p>
@@ -74,7 +74,7 @@ export default function BookPage() {
       <PullQuote book={book} />
 
       {reviews.length > 0 && (
-        <Section variant="surface">
+        <Section variant="surface" compact>
           <p className="section-label">Reviews</p>
           <div className="mt-6 divide-y divide-line border-t border-line">
             {reviews.map((appearance) => (
@@ -85,7 +85,7 @@ export default function BookPage() {
       )}
 
       {coverArt && (
-        <Section variant="base">
+        <Section variant="base" compact>
           <div className="relative mx-auto aspect-[3/4] w-full max-w-sm overflow-hidden rounded-sm shadow-lg shadow-ink/10">
             <Image
               src={coverArt}
