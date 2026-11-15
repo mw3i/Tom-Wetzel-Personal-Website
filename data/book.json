@@ -6,16 +6,24 @@
   "buyUrl": "https://www.barnesandnoble.com/w/a-cop-and-a-coffee-cup-some-simple-plain-spoken-wisdom-for-police-leadership-in-the-21st-century-tom-wetzel/1149411846",
   "buyLabel": "Get on Barnes & Noble",
   "coverImage": "book-cover",
-  "pullQuote": "A conversation as natural as two cops would have over a cup of joe.",
-  "pullQuoteAuthor": "Harold DeBoe",
-  "pullQuoteAuthorWorks": [
+  "quotes": [
     {
-      "title": "Justice on a Cold Platter",
-      "url": "https://www.amazon.com/dp/B0FM2F6Y9M"
+      "text": "A conversation as natural as two cops would have over a cup of joe.",
+      "author": "Harold DeBoe",
+      "authorWorks": [
+        {
+          "title": "Justice on a Cold Platter",
+          "url": "https://www.amazon.com/dp/B0FM2F6Y9M"
+        },
+        {
+          "title": "Tales of Suburban Cops",
+          "url": "https://www.amazon.com/Tales-Suburban-Cops-Harold-Deboe/dp/B0H2T8BFGT"
+        }
+      ]
     },
     {
-      "title": "Tales of Suburban Cops",
-      "url": "https://www.amazon.com/Tales-Suburban-Cops-Harold-Deboe/dp/B0H2T8BFGT"
+      "text": "Chief Wetzel has written a thought provoking book with pearls of wisdom that can be used in any leadership position as well as daily living.",
+      "author": "Doreen Rosa"
     }
   ]
 }

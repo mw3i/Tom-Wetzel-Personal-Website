@@ -31,6 +31,13 @@ export interface BookWork {
   url: string;
 }
 
+export interface BookQuote {
+  text: string;
+  author: string;
+  /** Other books by the quote's author, credited alongside their name. */
+  authorWorks?: BookWork[];
+}
+
 export interface Book {
   title: string;
   subtitle: string;
@@ -39,10 +46,7 @@ export interface Book {
   buyUrl: string;
   buyLabel: string;
   coverImage: ImageKey;
-  pullQuote: string;
-  pullQuoteAuthor: string;
-  /** Other books by the pull-quote's author, credited alongside their name. */
-  pullQuoteAuthorWorks?: BookWork[];
+  quotes: BookQuote[];
 }
 
 export interface TimelineEntry {
